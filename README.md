@@ -38,6 +38,40 @@ A teleprompter that runs in the browser: write or paste your script, then read i
 
 The script, your settings and your place in the script are saved in this browser only, so a reload brings them back. Nothing is uploaded. If the browser blocks storage (some private windows), the page still works but forgets on reload.
 
+## Dependencies per platform
+
+| | Use | Engine tests | Browser tests (`tests/*.e2e.cjs`) |
+|---|---|---|---|
+| **Linux** | any current browser, nothing to install | Node 20+ | Node 20+, Python 3, Playwright and its Chromium |
+| **macOS** | any current browser, nothing to install | Node 20+ | Node 20+, Python 3, Playwright and its Chromium |
+| **Windows** | any current browser, nothing to install | Node 20+ | not run on Windows: they start `python3 -m http.server` |
+
+Screens (the monitor list) needs Chrome or Edge. To run a copy locally, serve this folder with
+`python3 -m http.server` and open http://localhost:8000/. Node:
+
+```
+# Fedora (on an Atomic desktop, inside a toolbox)
+sudo dnf install nodejs
+```
+
+```
+# Debian / Ubuntu
+sudo apt install nodejs
+```
+
+```
+# macOS, Homebrew only
+brew install node
+```
+
+```
+# Windows
+winget install --id OpenJS.NodeJS.LTS
+```
+
+Playwright comes from the Topo repository checked out next to this one (`npm install` in
+`Topo/tests`, then `npx playwright install chromium`), or wherever `PLAYWRIGHT` points.
+
 ## Tests
 
 `node --test tests/` runs the engine tests (script parsing, the time-based motion including a 60 Hz vs 144 Hz check, the frame loop and countdown, the key map, the position mapping, and the translations). `node tests/present.e2e.cjs` runs a headless Chromium pass over the page, `node tests/outputs.e2e.cjs` one over output windows on a simulated second monitor, and `node tests/p3.e2e.cjs` one over headings, stops, jumps, live edits and timing; it uses Playwright from the Topo repository's test folder, checked out next to this one (or set `PLAYWRIGHT=/path/to/playwright`).
