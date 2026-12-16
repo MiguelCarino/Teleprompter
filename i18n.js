@@ -10,7 +10,7 @@ const SAMPLE_EN = 'Sample script.\n\nThis is the prompter. Press [Space] to star
 
 const I18N = {
     es: {
-        'JavaScript licence information': 'Información de licencias de JavaScript',
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript: cada script que ejecuta esta página es software libre, listado con su licencia y su código fuente para GNU LibreJS.',
         'Screens': 'Pantallas',
         'Find screens': 'Buscar pantallas',
         'Open an output window': 'Abrir una ventana de salida',
@@ -130,7 +130,7 @@ const I18N = {
         [SAMPLE_EN]: 'Guion de ejemplo.\n\nEsto es el teleprompter. Pulsa [Espacio] para empezar a desplazar y otra vez para pausar. Las flechas arriba y abajo cambian la velocidad, y las flechas izquierda y derecha mueven una línea.\n\nLas palabras entre [corchetes] son indicaciones para ti y se muestran en rojo. Mantén la vista cerca de la línea de lectura y deja que el texto venga a ti.\n\nPulsa [Esc] o Controles para abrir el editor. Escribe o pega allí tu propio guion. Se guarda en este navegador y nunca se sube.\n\nPulsa [F] para pantalla completa. Esta herramienta es [gratuita] y de [código abierto].',
     },
     'pt-BR': {
-        'JavaScript licence information': 'Informações de licença do JavaScript',
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript: cada script que esta página executa é software livre, listado com sua licença e seu código-fonte para o GNU LibreJS.',
         'Screens': 'Telas',
         'Find screens': 'Procurar telas',
         'Open an output window': 'Abrir uma janela de saída',
@@ -250,7 +250,7 @@ const I18N = {
         [SAMPLE_EN]: 'Roteiro de exemplo.\n\nEste é o teleprompter. Aperte [Espaço] para começar a rolar e de novo para pausar. As setas para cima e para baixo mudam a velocidade, e as setas para a esquerda e para a direita movem uma linha.\n\nPalavras entre [colchetes] são deixas para você e aparecem em vermelho. Mantenha os olhos perto da linha de leitura e deixe o texto vir até você.\n\nAperte [Esc] ou Controles para abrir o editor. Digite ou cole ali o seu próprio roteiro. Ele fica salvo neste navegador e nunca é enviado.\n\nAperte [F] para tela cheia. Esta ferramenta é [gratuita] e de [código aberto].',
     },
     ja: {
-        'JavaScript licence information': 'JavaScriptのライセンス情報',
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript：このページが実行するスクリプトはすべて自由ソフトウェアです。GNU LibreJS 向けに、それぞれのライセンスとソースを掲載しています。',
         'Screens': '画面',
         'Find screens': '画面を検出',
         'Open an output window': '出力ウィンドウを開く',
@@ -370,7 +370,7 @@ const I18N = {
         [SAMPLE_EN]: 'サンプル原稿です。\n\nこれがプロンプターです。[スペース]を押すとスクロールが始まり、もう一度押すと一時停止します。上下の矢印キーで速度を変え、左右の矢印キーで1行ずつ動かせます。\n\n[角かっこ]で囲んだ語は自分向けの合図で、赤で表示されます。視線を読み位置の近くに置き、文字が来るのを待ちましょう。\n\n[Esc]か「操作画面」を押すとエディターが開きます。そこに自分の原稿を入力するか貼り付けてください。原稿はこのブラウザに保存され、アップロードされることはありません。\n\n[F]を押すと全画面になります。このツールは[無料]で[オープンソース]です。',
     },
     ru: {
-        'JavaScript licence information': 'Сведения о лицензиях JavaScript',
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript: все скрипты этой страницы — свободные программы; их лицензии и исходный код перечислены для GNU LibreJS.',
         'Screens': 'Экраны',
         'Find screens': 'Найти экраны',
         'Open an output window': 'Открыть окно вывода',
